@@ -1,0 +1,77 @@
+.latest-episodes {
+  display: flex;
+  flex-direction: column;
+  padding: 6.25rem;
+}
+
+.latest-episodes__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.6rem 0;
+  gap: 1.87rem;
+}
+
+.latest-episodes__title {
+  font-size: 3rem;
+  line-height: 3.5rem;
+  letter-spacing: 0.18rem;
+}
+
+.latest-episodes__box {
+  display: flex;
+  padding: 2.5rem;
+  margin-top: 2.5rem;
+  gap: 3.3rem;
+
+  background-color: #000000;
+}
+
+.latest-episodes__img {
+  height: 100%;
+  max-width: 45%;
+}
+
+.latest-episodes__inner {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.latest-episodes__min-text {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 0.125rem 0.25rem;
+  border-radius: 0.25rem;
+  font-weight: 400;
+  font-size: 1.12rem;
+  line-height: 1.68rem;
+
+  color: var(--color-white);
+  background-color: #191919;
+}
+
+.latest-episodes__episode {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.68rem;
+  margin-top: 3rem;
+
+  color: var(--color-blue, #118da8);
+}
+
+.latest-episodes__subtitle {
+  font-size: 3rem;
+  line-height: 3.35rem;
+  letter-spacing: 0.16rem;
+  margin-top: 1.12rem;
+}
+
+.latest-episodes__text {
+  margin-top: 1.75rem;
+}
+
+.latest-episodes__btn {
+  margin-top: 1.12rem;
+  align-self: flex-start;
+}

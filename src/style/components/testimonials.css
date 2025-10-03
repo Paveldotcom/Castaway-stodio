@@ -1,0 +1,38 @@
+.testimonials__flex {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 6.25rem;
+}
+
+.testimonial {
+  display: flex;
+  flex-direction: column;
+  background-color: #000000;
+  padding: 3.125rem;
+  border-radius: 2rem;
+  width: calc(33.3% - 0.67rem);
+}
+
+.testimonial__stars {
+  display: flex;
+  gap: 0.32rem;
+}
+
+.testimonial__coment {
+  font-weight: 400;
+  font-size: 1.625rem;
+  line-height: 1.9rem;
+  margin-top: 1.125rem;
+
+  color: var(--color-white);
+}
+
+.testimonial__author {
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.2rem;
+  margin-top: 1.125rem;
+
+  color: var(--color-gray, rgba(255, 255, 255, 0.7));
+}

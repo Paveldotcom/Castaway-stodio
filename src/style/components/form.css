@@ -1,0 +1,65 @@
+.form__flex {
+  display: flex;
+  gap: 4.6rem;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  border-radius: 2rem;
+  padding: 3.75rem;
+}
+
+.form__info {
+  max-width: 40%;
+  overflow-wrap: anywhere;
+}
+
+.form__min-text {
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.65rem;
+
+  color: var(--color-blue, #118da8);
+}
+
+.form__title {
+  font-size: 3rem;
+  line-height: 3.9rem;
+  letter-spacing: 0.2rem;
+}
+
+.form__filling {
+  max-width: 600px;
+  color: var(--color-white, #ffffff);
+}
+
+.form__name {
+  display: flex;
+  flex-direction: column;
+}
+
+.form__label {
+  font-size: 0.875rem;
+  font-weight: 400;
+
+  color: var(--color-white, #ffffff);
+}
+
+.form__email {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.25rem;
+}
+
+.form__input {
+  width: 100%;
+  padding: 10px 15px;
+  border-radius: 0.35rem;
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.8rem;
+  border: 1px solid var(--color-blue, #118da8);
+  margin-top: 0.5rem;
+  background-color: #191919;
+
+  color: var(--color-gray, rgba(255, 255, 255, 0.7));
+}

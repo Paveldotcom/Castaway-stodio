@@ -1,0 +1,137 @@
+/* Global */
+
+@media (max-width: 1200px) {
+  html {
+    font-size: 90%;
+  }
+
+  .container {
+    padding-left: 8%;
+    padding-right: 8%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 75%;
+  }
+
+  .container {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .text {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+}
+
+/* Header */
+
+@media (max-width: 1200px) {
+}
+
+@media (max-width: 768px) {
+  .header__burger {
+    display: block;
+    position: relative;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 200;
+  }
+
+  .header__burger span,
+  .header__burger::before,
+  .header__burger::after {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--color-white, #ffffff);
+    border-radius: 2px;
+    transition: 0.3s;
+  }
+
+  .header__burger span {
+    display: block;
+    top: 8px;
+  }
+
+  .header__burger::before {
+    content: "";
+    top: 0;
+  }
+
+  .header__burger::after {
+    content: "";
+    bottom: 0;
+  }
+
+  .header__list {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #151515;
+    padding-top: 100px;
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    transform: translateY(-100%);
+    transition: 0.3s;
+    z-index: 100;
+  }
+
+  #burger-toggle:checked ~ .header__burger::before {
+    transform: rotate(45deg);
+    top: 8px;
+  }
+
+  #burger-toggle:checked ~ .header__burger::after {
+    transform: rotate(-45deg);
+    bottom: 8px;
+  }
+
+  #burger-toggle:checked ~ .header__burger span {
+    transform: scale(0);
+  }
+
+  #burger-toggle:checked ~ .header__list {
+    transform: translateY(0);
+  }
+}
+
+/* Latest-episodes */
+
+@media (max-width: 768px) {
+  .latest-episodes__box {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Form */
+@media (max-width: 768px) {
+  .form__flex {
+    flex-direction: column;
+  }
+}
+
+/* Testimonials */
+
+@media (max-width: 768px) {
+  .testimonial {
+    width: calc(50% - 0.67rem);
+  }
+}
+
+/* Footer */
+
+@media (max-width: 768px) {
+  .footer__navigation {
+    display: none;
+  }
+}
